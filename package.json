@@ -53,5 +53,8 @@
 		"infra:provision": "node scripts/provision-env.mjs",
 		"dev:auth-only": "npm run dev --workspace=apps/auth",
 		"dev:cdn": "node scripts/dev-cdn.mjs"
+	},
+	"overrides": {
+		"terser": "^5.51.3"
 	}
 }

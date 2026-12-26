@@ -50,7 +50,7 @@ not required.
 
 ```bash
 rustup target add wasm32-unknown-unknown    # WASM target for the Rust argon-hasher
-cargo install worker-build --version '^0.7' # builds the hasher Worker
+cargo install --locked worker-build --version '^0.9' # builds the hasher Worker
 npm install                                 # installs all workspace dependencies
 ```
 
@@ -184,7 +184,7 @@ After deployment, confirm in the [Cloudflare Dashboard](https://dash.cloudflare.
 <Accordions>
   <Accordion title="argon-hasher deploy fails with a WASM error">
     Ensure the WASM target is installed (`rustup target add wasm32-unknown-unknown`) and
-    `worker-build` is present (`cargo install worker-build --version '^0.7'`).
+    `worker-build` is present (`cargo install --locked worker-build --version '^0.9'`).
   </Accordion>
   <Accordion title="Auth worker fails with 'Service binding not found'">
     Deploy `argon-hasher` first (`npm run deploy:argon-hasher`) and confirm the binding in
