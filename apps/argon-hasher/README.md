@@ -46,7 +46,7 @@ See [Workers Logs](https://developers.cloudflare.com/workers/observability/logs/
 3. Install the Workers build tool (also run automatically from `wrangler.toml` `[build]`):
 
    ```bash
-   cargo install worker-build --version '^0.7'
+   cargo install --locked worker-build --version '^0.9'
    ```
 
 4. Install [Wrangler](https://developers.cloudflare.com/workers/wrangler/) (via `npm`/`npx`).
