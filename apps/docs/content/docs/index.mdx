@@ -45,8 +45,7 @@ Workers, a D1 database, an R2 bucket, and a publishable TypeScript client librar
     discovery, JWKS, and <code>/userinfo</code>.
   </Card>
   <Card icon={<ScanFace className="text-sky-500" />} title="Modern auth" href="/docs/features/authentication">
-    Argon2id passwords, WebAuthn passkeys, email OTP and authenticator-app (TOTP) MFA, and Google
-    sign-in.
+    Argon2id passwords, WebAuthn passkeys, and MFA with email OTP or an authenticator app (TOTP).
   </Card>
   <Card icon={<Cpu className="text-violet-500" />} title="Edge-optimized hashing" href="/docs/architecture/argon-hasher">
     Argon2id runs in an isolated Rust/Wasm Worker to keep expensive hashing off the main isolate's
@@ -70,7 +69,7 @@ Workers, a D1 database, an R2 bucket, and a publishable TypeScript client librar
 | **OpenID Connect** | OIDC discovery, JWKS endpoint, `/userinfo`, ID tokens (RS256) |
 | **Dynamic Client Registration** | RFC 7591 self-registration for public clients (MCP-ready), rate-limited |
 | **Resource indicators** | RFC 8707 `resource` audience binding on access tokens |
-| **Authentication** | Password (Argon2id), passkeys (WebAuthn), Google sign-in |
+| **Authentication** | Password (Argon2id), passkeys (WebAuthn) |
 | **Multi-factor** | Email OTP (site-wide) and authenticator-app TOTP (per-user, RFC 6238) |
 | **Admin** | Dashboard for users, clients, tokens, audit log, site settings, password policies |
 | **Infrastructure** | Cloudflare D1 (SQLite), R2 (object storage), Terraform provisioning |
