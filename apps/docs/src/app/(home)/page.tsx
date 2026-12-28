@@ -38,7 +38,7 @@ const features = [
     icon: ScanFace,
     color: 'text-sky-500',
     title: 'Modern authentication',
-    body: 'Argon2id passwords, WebAuthn passkeys, email OTP and authenticator-app (TOTP) MFA, and Google sign-in.',
+    body: 'Argon2id passwords, WebAuthn passkeys, and MFA with email OTP or an authenticator app (TOTP).',
     href: '/docs/features/authentication',
   },
   {

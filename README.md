@@ -45,7 +45,7 @@ graph LR
 |---|---|
 | **OAuth 2.1** | Authorization Code + PKCE (S256), Client Credentials, Refresh Token with rotation |
 | **OpenID Connect** | OIDC discovery, JWKS endpoint, `/userinfo`, ID tokens (RS256) |
-| **Authentication** | Password (Argon2id), Passkeys (WebAuthn) with multiple devices per user, Google sign-in |
+| **Authentication** | Password (Argon2id), Passkeys (WebAuthn) with multiple devices per user |
 | **Multi-factor** | Email OTP and authenticator-app (TOTP) — offered during sign-in and self-managed in settings |
 | **Passkey self-service** | Enroll, rename, remove, and verify-on-this-device, all from user settings |
 | **User flows** | Registration, email verification, password reset |
